@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.pervyschet/pervyschet",
+  "title": "Первый счёт",
+  "description": "Russian finance: RKO tariffs, bank deposits, CBR rates, sport insurance, debit cards & loans.",
+  "version": "1.1.0",
+  "websiteUrl": "https://pervyschet.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pervyschet.ru/mcp"
+    }
+  ]
+}
